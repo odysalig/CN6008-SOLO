@@ -7,6 +7,7 @@ public class Expense {
     public double amount;
     public String category;
     public String description;
+
     public String date;
 
     public Expense() { //Constructorσ

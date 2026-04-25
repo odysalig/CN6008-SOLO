@@ -35,6 +35,8 @@ public class MainActivity extends AppCompatActivity {
             startActivity(intent);
         });
 
+
+
         //Όταν πατηθεί το κουμπί View Expenses , ανοίγει το ExpenseListActivity
         viewBtn.setOnClickListener(v -> {
             Intent intent = new Intent(MainActivity.this, ExpenseListActivity.class);
